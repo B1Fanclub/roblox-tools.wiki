@@ -1,2 +1,2 @@
-*⭐ - Recommended
-*🌐 - Index
+* ⭐ - Recommended
+* 🌐 - Index
