@@ -1,5 +1,5 @@
 * ⭐ - [OnlyRetroRobloxHere {2007E-2013L}](https://onlyretrorobloxhere.itch.io/orrh)
 * ⭐ - [Novetus {2007E-2012E}](https://bitl.itch.io/novetus)
-* ⭐ - [Roblox Freedom Distribution {Any client}](https://github.com/Windows81/Roblox-Freedom-Distribution)
+* ⭐ - [Rōblox: Freedom Distribution {Any client}](https://github.com/Windows81/Roblox-Freedom-Distribution)
 * 🚧 - [Unnamed Launcher {2007L-2017L}](https://redlib.kittywi.re/r/oldrobloxrevivals/comments/1k5b05h/upcoming_launcher_teaser_2015m/)
 * [Jetray's RobloxFilteringDisabled {2008M-2022M}](https://beepboopbap.itch.io/filtering-disabled)
